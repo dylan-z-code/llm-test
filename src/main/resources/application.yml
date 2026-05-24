@@ -1,0 +1,16 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+agentscope:
+  deepseek:
+    api-key: ${DEEPSEEK_API_KEY}
+    model-name: deepseek-chat
+    base-url: https://api.deepseek.com
+  agent:
+    name: DeepSeekAssistant
+    sys-prompt: 你是一个有帮助的AI助手，请用中文回答问题。
